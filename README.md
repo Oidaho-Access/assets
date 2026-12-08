@@ -1,2 +1,1 @@
-# assets
-Ресурсы Kyreth
+# Assets
